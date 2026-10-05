@@ -1,5 +1,5 @@
 * [Home](Home)
-  * [Technologies](Technologies)
+  * [Recepies](Recepies)
     * [Batteries charging](Technologies-Batteries-charging)
     * [Batteries discharging](Technologies-Batteries-discharging)
   * [Items](Items)
