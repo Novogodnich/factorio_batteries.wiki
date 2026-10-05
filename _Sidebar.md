@@ -1,4 +1,4 @@
-* [Home page](Home-page)
+* [Home](Home)
   * [Technologies](Technologies)
     * [some page](Technologies-some-page-1)
     * [some page](Technologies-some-page-2)
